@@ -1,10 +1,12 @@
 # MindNotes RS
 
+> **想在 Windows 上用白板？** [下载 MindNotes Pro](https://github.com/11suixing11/mindnotes-pro/releases/latest)（安装版或免安装 ZIP），或查看[主仓库源码](https://github.com/11suixing11/mindnotes-pro)。这里保留的是 Rust 迁移早期的 v0.1.0，适合对照重构过程。
+
 MindNotes Pro 的原生 Rust 桌面重构。界面、绘图、文档编辑、保存、图片与 PDF 导出、托盘和桌面批注均由 Rust 实现，使用 eframe / egui 0.38 与 WGPU。
 
 当前可用范围和剩余差异见 [MIGRATION.md](MIGRATION.md)。原版参考为 [MindNotes Pro v5.3.0](https://github.com/11suixing11/mindnotes-pro/tree/90e7f50)，本仓库包含原生 Rust 工程，运行程序不需要原版源码。
 
-[下载 Windows x64 免安装版](https://github.com/11suixing11/mindnotes-rs/releases/latest) · [迁移与已知差异](MIGRATION.md) · [更新记录](CHANGELOG.md)
+[下载 v0.1.0 原型](https://github.com/11suixing11/mindnotes-rs/releases/tag/v0.1.0) · [迁移与已知差异](MIGRATION.md) · [更新记录](CHANGELOG.md)
 
 ZIP 解压后，双击 mindnotes-rs.exe 打开白板，或双击 mindnotes-pen.exe 直接启动悬浮笔。当前为早期原生版本，功能迁移与设备验收仍按迁移清单推进。
 
